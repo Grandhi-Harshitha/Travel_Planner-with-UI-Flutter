@@ -73,7 +73,7 @@ We welcome all kinds of contributions — whether it's enhancing the UI, adding 
 
 ## 👤 Author
 
-**Gugulothu Bindu**  
+**Grandhi Harshitha**  
 Flutter Developer 
 
 ---
